@@ -1,0 +1,103 @@
+:root {
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --text: #111827;
+    --col: #e5e7eb;
+    --accent: #2563eb;
+}
+
+body.dark {
+    --bg: #111827;
+    --card: #1f2937;
+    --text: #f9fafb;
+    --col: #374151;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#form {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+#input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #9ca3af;
+    font-size: 16px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.col {
+    background: var(--col);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.col h2 {
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.list {
+    min-height: 200px;
+}
+
+.col.over {
+    outline: 2px dashed var(--accent);
+}
+
+.card {
+    background: var(--card);
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: grab;
+}
+
+.card button {
+    background: #dc2626;
+    padding: 4px 10px;
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
